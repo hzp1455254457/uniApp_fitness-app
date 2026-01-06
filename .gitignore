@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+dist/
+.hbuilder/
+.hbuilderx/
+unpackage/
+*.log
+package-lock.json
+yarn.lock
